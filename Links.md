@@ -7,6 +7,7 @@ Interesting thoughts about units in PLs, dimensional analysis etc.
 * [Units of Measure in F#: Part Three, Generic Units](http://blogs.msdn.com/b/andrewkennedy/archive/2008/09/04/units-of-measure-in-f-part-three-generic-units.aspx)
 * [Units of Measure in F#: Part Four, Parameterized Types](http://blogs.msdn.com/b/andrewkennedy/archive/2009/06/09/units-of-measure-in-f_2300_-part-four-parameterized-types.aspx)
 * [Frink &ndash; Programming Language supporting units](http://futureboy.us/frinkdocs/)
+* Units are a torsor over the positive/non-zero reals: [torsor in nLab](http://ncatlab.org/nlab/show/torsor#in_sets)
 
 Unit systems:
 
