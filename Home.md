@@ -1,3 +1,3 @@
 Welcome to the quantities wiki!
 
-* [Links](Links) to other projects, stuff about dimensional analysis etc.
+* [Links](https://github.com/timjb/quantities/wiki/Links) to other projects, stuff about dimensional analysis etc.
