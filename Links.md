@@ -8,6 +8,12 @@ Interesting thoughts about units in PLs, dimensional analysis etc.
 * [Units of Measure in F#: Part Four, Parameterized Types](http://blogs.msdn.com/b/andrewkennedy/archive/2009/06/09/units-of-measure-in-f_2300_-part-four-parameterized-types.aspx)
 * [Frink &ndash; Programming Language supporting units](http://futureboy.us/frinkdocs/)
 
+Unit systems:
+
+* [WP: SI base unit](http://en.wikipedia.org/wiki/SI_base_unit)
+* [WP: SI derived unit](http://en.wikipedia.org/wiki/SI_derived_unit)
+* [WP: Metric prefix](http://en.wikipedia.org/wiki/Metric_prefix)
+
 Libraries in other programming languages:
 
 * Python: [python-quantities](https://github.com/python-quantities/python-quantities)
