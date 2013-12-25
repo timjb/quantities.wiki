@@ -22,6 +22,10 @@ Libraries in other programming languages:
 * JavaScript: [js-quantities](https://github.com/gentooboontoo/js-quantities)
 * Haskell: [units](https://github.com/goldfirere/units), [dimensional](http://hackage.haskell.org/package/dimensional), [haskell-unittyped](https://bitbucket.org/xnyhps/haskell-unittyped/src)
 
+Software errors caused by units mismatches:
+
+* [WP: Mars Climate Orbiter](http://en.wikipedia.org/wiki/Mars_Climate_Orbiter)
+
 Humor
 
 * [New Cuyama Road Sign](http://en.wikipedia.org/wiki/File:New_cuyama.jpg)
