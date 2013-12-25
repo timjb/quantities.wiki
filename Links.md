@@ -1,0 +1,9 @@
+Interesting thoughts about units in PLs, dimensional analysis etc.
+
+* [Formalizing quantities that have units](http://math.stackexchange.com/questions/517590/formalizing-quantities-that-have-units)
+* [A mathematical formalisation of dimensional analysis](http://terrytao.wordpress.com/2012/12/29/a-mathematical-formalisation-of-dimensional-analysis/)
+* [Units of Measure in F#: Part One, Introducing Units](http://blogs.msdn.com/b/andrewkennedy/archive/2008/08/29/units-of-measure-in-f-part-one-introducing-units.aspx)
+* [Units of Measure in F#: Part Two, Unit Conversions](http://blogs.msdn.com/b/andrewkennedy/archive/2008/09/02/units-of-measure-in-f-part-two-unit-conversions.aspx)
+* [Units of Measure in F#: Part Three, Generic Units](http://blogs.msdn.com/b/andrewkennedy/archive/2008/09/04/units-of-measure-in-f-part-three-generic-units.aspx)
+* [Units of Measure in F#: Part Four, Parameterized Types](http://blogs.msdn.com/b/andrewkennedy/archive/2009/06/09/units-of-measure-in-f_2300_-part-four-parameterized-types.aspx)
+* [Frink &ndash; Programming Language supporting units](http://futureboy.us/frinkdocs/)
