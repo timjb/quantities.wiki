@@ -21,3 +21,8 @@ Libraries in other programming languages:
 * Ruby: [ruby-units](https://github.com/olbrich/ruby-units), [quantity](https://github.com/bhuga/quantity)
 * JavaScript: [js-quantities](https://github.com/gentooboontoo/js-quantities)
 * Haskell: [units](https://github.com/goldfirere/units), [dimensional](http://hackage.haskell.org/package/dimensional), [haskell-unittyped](https://bitbucket.org/xnyhps/haskell-unittyped/src)
+
+Humor
+
+* [New Cuyama Road Sign](http://en.wikipedia.org/wiki/File:New_cuyama.jpg)
+* [Trial and error dimensional analysis](http://physicsjourneytolife.blogspot.de/2013/01/day-10-fundamentals-of-physics-14.html)
