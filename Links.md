@@ -14,6 +14,7 @@ Unit systems:
 * [WP: SI base unit](http://en.wikipedia.org/wiki/SI_base_unit)
 * [WP: SI derived unit](http://en.wikipedia.org/wiki/SI_derived_unit)
 * [WP: Metric prefix](http://en.wikipedia.org/wiki/Metric_prefix)
+* [WP: Imperial units](http://en.wikipedia.org/wiki/Imperial_units)
 * [SI brochure](http://www.bipm.org/en/si/si_brochure/)
 
 Libraries in other programming languages:
