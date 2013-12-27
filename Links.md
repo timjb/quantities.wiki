@@ -33,3 +33,4 @@ Humor
 
 * [New Cuyama Road Sign](http://en.wikipedia.org/wiki/File:New_cuyama.jpg)
 * [Trial and error dimensional analysis](http://physicsjourneytolife.blogspot.de/2013/01/day-10-fundamentals-of-physics-14.html)
+* [http://en.wikipedia.org/wiki/List_of_humorous_units_of_measurement](List of humorous units of measurement)
