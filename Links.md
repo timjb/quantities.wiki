@@ -20,7 +20,7 @@ Unit systems:
 
 Libraries in other programming languages:
 
-* Agda: [UnitsAsTypes](https://github.com/sfxfactor/UnitsAsTypes)
+* Agda: [UnitsAsTypes](https://github.com/sfxfactor/UnitsAsTypes), [Static-Dimensions](https://github.com/sheganinans/Static-Dimensions)
 * Python: [python-quantities](https://github.com/python-quantities/python-quantities)
 * Ruby: [ruby-units](https://github.com/olbrich/ruby-units), [quantity](https://github.com/bhuga/quantity)
 * JavaScript: [js-quantities](https://github.com/gentooboontoo/js-quantities)
