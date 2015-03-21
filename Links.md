@@ -1,3 +1,8 @@
+Papers about types and units of measurement:
+
+* [Relational Parametricity and Units of Measure](http://research.microsoft.com/pubs/64034/relationalparametricityandunitsofmeasure.pdf)
+* [Fibrational Units of Measure](http://msp.cis.strath.ac.uk/fibs-2014/slides/revell.pdf)
+
 Interesting thoughts about units in PLs, dimensional analysis etc.
 
 * [Formalizing quantities that have units](http://math.stackexchange.com/questions/517590/formalizing-quantities-that-have-units)
