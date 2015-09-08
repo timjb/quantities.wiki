@@ -34,6 +34,7 @@ Libraries in other programming languages:
 * JavaScript: [js-quantities](https://github.com/gentooboontoo/js-quantities)
 * Haskell: [units](https://github.com/goldfirere/units), [dimensional](http://hackage.haskell.org/package/dimensional), [haskell-unittyped](https://bitbucket.org/xnyhps/haskell-unittyped/src)
 * C++: [Boost Units](http://www.boost.org/doc/libs/1_55_0/doc/html/boost_units/)
+* Haskell Type checker plugin for UoM: [uom-plugin](https://github.com/adamgundry/uom-plugin/), [Talk at ICFP](https://youtu.be/UizO7fZSkPY)
 
 Software errors caused by units mismatches:
 
