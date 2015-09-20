@@ -43,5 +43,6 @@ Software errors caused by units mismatches:
 Humor
 
 * [New Cuyama Road Sign](http://en.wikipedia.org/wiki/File:New_cuyama.jpg)
+* [Snowmass Village Road Sign](http://conway.rutgers.edu/~ccshan/wiki/blog/posts/Differentiation/image1.jpg)
 * [Trial and error dimensional analysis](http://physicsjourneytolife.blogspot.de/2013/01/day-10-fundamentals-of-physics-14.html)
 * [WP: List of humorous units of measurement](http://en.wikipedia.org/wiki/List_of_humorous_units_of_measurement)
