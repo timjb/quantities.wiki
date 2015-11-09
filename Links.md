@@ -32,7 +32,7 @@ Libraries in other programming languages:
 * Python: [python-quantities](https://github.com/python-quantities/python-quantities)
 * Ruby: [ruby-units](https://github.com/olbrich/ruby-units), [quantity](https://github.com/bhuga/quantity)
 * JavaScript: [js-quantities](https://github.com/gentooboontoo/js-quantities)
-* Haskell: [units](https://github.com/goldfirere/units), [dimensional](http://hackage.haskell.org/package/dimensional), [haskell-unittyped](https://bitbucket.org/xnyhps/haskell-unittyped/src)
+* Haskell: [units](https://github.com/goldfirere/units), [dimensional](http://hackage.haskell.org/package/dimensional), [haskell-unittyped](https://bitbucket.org/xnyhps/haskell-unittyped/src), [quantities](https://github.com/jdreaver/quantities)
 * C++: [Boost Units](http://www.boost.org/doc/libs/1_55_0/doc/html/boost_units/)
 * Haskell Type checker plugin for UoM: [uom-plugin](https://github.com/adamgundry/uom-plugin/), [Talk at ICFP](https://youtu.be/UizO7fZSkPY)
 
