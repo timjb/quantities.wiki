@@ -1,3 +1,5 @@
+If you know an interesting project, paper etc. you're invited to add it to this list!
+
 Papers about types and units of measurement:
 
 * [Relational Parametricity and Units of Measure](http://research.microsoft.com/pubs/64034/relationalparametricityandunitsofmeasure.pdf)
