@@ -37,6 +37,7 @@ Libraries in other programming languages:
 * Haskell: [units](https://github.com/goldfirere/units), [dimensional](https://github.com/bjornbm/dimensional-dk/), [haskell-unittyped](https://bitbucket.org/xnyhps/haskell-unittyped/src), [quantities](https://github.com/jdreaver/quantities)
 * C++: [Boost Units](http://www.boost.org/doc/libs/1_55_0/doc/html/boost_units/)
 * Haskell Type checker plugin for UoM: [uom-plugin](https://github.com/adamgundry/uom-plugin/), [Talk at ICFP](https://youtu.be/UizO7fZSkPY)
+* Rust: [dimensioned](https://github.com/paholg/dimensioned)
 
 Software errors caused by units mismatches:
 
