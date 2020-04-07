@@ -18,6 +18,10 @@ Interesting thoughts about units in PLs, dimensional analysis etc.
 * [twitter.com/UnitFact](https://twitter.com/UnitFact)
 * [Some notes by gtoal on adding dimensional units to C](https://docs.google.com/document/d/1Fsf_QXVMELPE2ENt1YBzdLICv0mPu4fF6TiWb7EO9gk/edit?usp=sharing)
 * [Alladin](https://user.eng.umd.edu/~austin/aladdin.d/quantity-defn.html)
+* [Groovy: A Domain-specific language for unit manipulations](https://dzone.com/articles/domain-specific-language-unit-)
+* [Conversion of units of measurement](http://www.cs.utexas.edu/users/novak/units95.html)
+* [Frink](http://futureboy.us/frinkdocs/)
+* [Dicom](http://www.knowbotron.com/dicom/dicom_info.htm)
 
 Unit systems:
 
