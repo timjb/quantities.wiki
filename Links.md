@@ -17,6 +17,7 @@ Interesting thoughts about units in PLs, dimensional analysis etc.
 * Units of measurement are a torsor over the positive/non-zero reals: [torsor in nLab](http://ncatlab.org/nlab/show/torsor#in_sets)
 * [twitter.com/UnitFact](https://twitter.com/UnitFact)
 * [Some notes by gtoal on adding dimensional units to C](https://docs.google.com/document/d/1Fsf_QXVMELPE2ENt1YBzdLICv0mPu4fF6TiWb7EO9gk/edit?usp=sharing)
+* [Alladin](https://user.eng.umd.edu/~austin/aladdin.d/quantity-defn.html)
 
 Unit systems:
 
