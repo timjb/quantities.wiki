@@ -20,7 +20,6 @@ Interesting thoughts about units in PLs, dimensional analysis etc.
 * [Alladin](https://user.eng.umd.edu/~austin/aladdin.d/quantity-defn.html)
 * [Groovy: A Domain-specific language for unit manipulations](https://dzone.com/articles/domain-specific-language-unit-)
 * [Conversion of units of measurement](http://www.cs.utexas.edu/users/novak/units95.html)
-* [Frink](http://futureboy.us/frinkdocs/)
 * [Dicom](http://www.knowbotron.com/dicom/dicom_info.htm)
 
 Unit systems:
