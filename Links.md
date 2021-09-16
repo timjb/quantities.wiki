@@ -21,6 +21,7 @@ Interesting thoughts about units in PLs, dimensional analysis etc.
 * [Groovy: A Domain-specific language for unit manipulations](https://dzone.com/articles/domain-specific-language-unit-)
 * [Conversion of units of measurement](http://www.cs.utexas.edu/users/novak/units95.html)
 * [Dicom](http://www.knowbotron.com/dicom/dicom_info.htm)
+* [Foundational Ontologies for Units of Measure](http://tarski.ume.maine.edu/publications/MGruninger_FOIS-2018.pdf)
 
 Unit systems:
 
