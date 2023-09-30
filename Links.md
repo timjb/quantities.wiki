@@ -44,6 +44,7 @@ Libraries in other programming languages:
 * C++: [Boost Units](http://www.boost.org/doc/libs/1_55_0/doc/html/boost_units/)
 * Haskell Type checker plugin for UoM: [uom-plugin](https://github.com/adamgundry/uom-plugin/), [Talk at ICFP](https://youtu.be/UizO7fZSkPY)
 * Rust: [dimensioned](https://github.com/paholg/dimensioned)
+* Swift: [Physical](https://github.com/hyperjeff/Physical)
 
 Software errors caused by units mismatches:
 
